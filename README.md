@@ -1,4 +1,4 @@
-# ApplyMate - AI Multi-Agent System
+<img width="360" height="273" alt="image" src="https://github.com/user-attachments/assets/21955564-b23a-486b-aafe-57eef4d3a1d6" /># ApplyMate - AI Multi-Agent System
 
 ApplyMate is a multi-agent system that helps students discover, match, and apply
 to hackathons and internships automatically.
@@ -20,3 +20,27 @@ to hackathons and internships automatically.
 - `main.py` - Coordinator that runs all three agents together
 
 ## How to run
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/SavitriKumari732/ApplyMate.git
+```
+
+### 2. Open the project folder
+
+```bash
+cd ApplyMate
+```
+
+### 3. Run the project
+
+```bash
+python main.py
+```
+
+### 4. What happens?
+
+- Scout Agent finds opportunities.
+- Match Agent checks skill matching.
+- Drafter Agent generates an application message.
