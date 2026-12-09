@@ -1,4 +1,4 @@
-<img width="360" height="273" alt="image" src="https://github.com/user-attachments/assets/21955564-b23a-486b-aafe-57eef4d3a1d6" /># ApplyMate - AI Multi-Agent System
+# ApplyMate - AI Multi-Agent System
 
 ApplyMate is a multi-agent system that helps students discover, match, and apply
 to hackathons and internships automatically.
